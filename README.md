@@ -28,17 +28,10 @@ GROQ_API_KEY=your-groq-api-key-here
 3. Run the app
 ```bash
 python test.py
-```
-
-4. Open browser at `http://localhost:7860`
+````
 
 ## 🔑 Get Free Groq API Key
 Go to https://console.groq.com and sign up for free!
-
-## 👨‍💻 Author
-**Your Name**
-- LinkedIn: your-linkedin-link
-- GitHub: your-github-link
 
 ## ⭐ If you found this helpful please give it a star on GitHub!
 
